@@ -1,0 +1,888 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width , initial-scale=1.0">
+
+
+
+<title> SCOOPE </title>
+
+
+<!-- google fonts -->
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+
+<!-- icons -->
+<!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+
+<!-- css -->
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="media.css">
+
+
+
+</head>
+
+
+<body>
+
+
+<!-- container -->
+
+<div class="container">
+
+<nav class="navbar">
+
+<!--logo -->
+<a href="#" class="logo">
+    <img src="img/logo.png" >
+</a>
+
+
+<!-- navlinks -->
+<ul class="navlinks" id="navlinks">
+
+    <li>
+        <a href="#home">Home</a>
+    </li>
+
+
+
+    <!-- menu dropdown -->
+    <li class="dropdown">
+        <a href="#menu" class="menu">
+            Menu <i class="fa-solid fa-chevron-down"></i>
+        </a>
+
+        <ul class="dropdownmenu">
+
+            <h4> Explore Our Menu </h4>
+
+
+            <!-- ice cream -->
+            <li>
+                <i class="fa-solid fa-ice-cream"></i>
+                <a href="#icecream">Ice Cream</a>
+               
+                <p>Classic & Signature scoops</p>
+
+        
+            </li>
+
+           
+            <li>
+                <i class="fa-solid fa-glass-water"></i>
+                <a href="#milkshakes">Milkshakes</a>
+
+             
+                <p>Thick & Creamy Drinks</p>
+
+                
+            </li>
+
+            
+            <li>
+                <i class="fa-solid fa-cake-candles"></i>
+                <a href="#sundaes">Sundaes</a>
+
+                <p>Sweet layered treats</p>
+
+                
+            </li>
+        </ul>
+    </li>
+
+    <li>
+        <a href="#about">About</a>
+    </li>
+
+    <li>
+        <a href="#whyscoope">Why Scoope</a>
+    </li>
+
+    <li>
+        <a href="#events">Events</a>
+    </li>
+
+    <li>
+        <a href="#contact">Contact</a>
+    </li>
+
+
+</ul>
+
+
+
+   <!-- navicons -->
+    <div class="navicons" id="navicon">
+        <a href="#">
+            <i class="fa-solid fa-bag-shopping"></i>
+            <span id="cartcount">0</span>
+        </a>
+    </div>
+
+
+    <!-- menu button  -->
+    <div class="menubutton" id="menubutton">
+        <i class="fa-solid fa-bars"></i>
+    </div>
+
+</nav>
+
+
+<!---- hero section ---->
+
+
+<section class="hero" id="hero">
+
+    <!--hero section content -->
+
+    <div class="herocontent">
+        <span class="herobadge">
+            <i class="fa-solid fa-cherries"></i>
+            SWEET MOMENTS
+        </span>
+
+        <h3>Discover Your New Favourite Flavour of Happiness</h3>
+
+        <p>
+         Whether you love rich chocolate, fruity strawberry, or smooth vanilla,
+         <br> there’s a perfect scoop waiting just for you.
+        </p>
+
+        <a href="#menu" class="herobtn">
+            Explore Menu
+            <div class="btnarricon">
+            <i class="fa-solid fa-arrow-right"></i>
+            </div>
+        </a>
+    </div>
+
+
+    <div class="heroimage">
+        <img src="img/heroimg.png">
+    </div>
+
+
+</section>
+
+
+</div> <!-- container -->
+
+
+
+
+
+
+
+
+
+
+
+
+<!------- ice cream collection ------->
+
+<section class="ic-section">
+
+    <div class="ic-container">
+
+            <div class="ic-heading">
+                <span>
+                    SCOOPE SPECIAL
+                </span>
+                <h1>Find Your Favourite Ice Cream Flavour</h1>
+                <p>Happiness comes in different flavours. <br>
+                    Pick your favourite scoop!</p>
+            </div>
+
+
+            <!-- category buttons -->
+            <div class="category-btns">
+                <button class="ic-buttons  active" data-category="all">
+                    All Flavours
+                </button>
+
+                <button class="ic-buttons" data-category="fruity">
+                    Fruity
+                </button>
+
+                <button class="ic-buttons" data-category="choc">
+                    Chocolate
+                </button>
+
+                <button class="ic-buttons" data-category="classic">
+                    Classic
+                </button>
+            </div>
+
+            <!-- ice cream flavours -->
+            <div class="ic-flavours" id="ic-flavours">
+            </div>
+               
+
+            <!--ic-footer-->
+            <div class="ic-footer">
+                    <p>12 flavours. Endless happinesss.</p>
+            </div>
+
+    </div><!-- ic-container-->
+
+</section>
+
+
+
+
+<!------- sundaes collection ------->
+
+<section class="sd-section">
+
+    <div class="sd-container">
+
+            <div class="sd-heading">
+                <span>
+                    SCOOPE SPECIAL
+                </span>
+                <h1>Discover Our Delicious Sundaes</h1>
+                <p>Scoops, sauces, and toppings all in one!<br>
+                Find your perfect sundae.</p>
+            </div>
+
+
+            <!-- category buttons -->
+            <div class="sd-category-btns">
+                <button class="sd-buttons  active" data-category="allsundaes">
+                    All Flavours
+                </button>
+
+                <button class="sd-buttons" data-category="cookie">
+                    Cookie 
+                </button>
+
+                <button class="sd-buttons" data-category="brownie">
+                    Brownie
+                </button>
+
+                <button class="sd-buttons" data-category="candycrunch">
+                    Candy & Crunch
+                </button>
+            </div>
+
+            <!-- ice cream flavours -->
+            <div class="sd-flavours" id="sd-flavours">
+            </div>
+               
+
+            <!--sd-footer-->
+            <div class="sd-footer">
+                    <p>Every sundae is a little celebration.</p>
+            </div>
+
+    </div><!-- sundaes-container-->
+
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+<!---- ABOUT US ---->
+
+<section class="aboutus">
+    <div class="aboutcontainer">
+        
+
+        <!-- about us card -->
+        <div class="aboutcardcontainer">
+
+            <!-- card 1 -->
+            <div class="aboutcard">
+                <div class="abouticon">
+                     <i class="fa-solid fa-ice-cream"></i>
+                </div>
+                <h3>A Sweet Beginning</h3>
+
+                <p>
+                 SCOOPE was created from a simple love for 
+                 ice cream and a passion for bringing happiness 
+                 through every scoop. What started as a little 
+                 dream has grown into a place where creativity 
+                 meets irresistible flavours. 
+                 We believe ice cream is more than just a dessert,
+                 it's a way to celebrate little moments, 
+                 share smiles, and create sweet memories. 
+                 From classic favourites to exciting new creations, 
+                 every flavour is made to bring something special 
+                 to your day. At SCOOPE, we are here to make 
+                 every visit a delightful experience, one scoop 
+                 at a time!
+                </p>
+            </div>
+
+
+
+            <!-- card 2 -->
+            <div class="aboutcard">
+                <div class="aboutcardimage">
+                    <img src="img/aboutimg.png">
+                </div>
+            </div>
+
+
+        </div>
+    </div>
+</section>
+
+
+
+
+
+
+<!-- image box modal -->
+
+<div class="icmodal" id="icmodal">
+    <div class="icmodalbox">
+        <button class="icclosebtn" id="icclosebtn">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+        <img id="theimgdisplay" src="">
+    </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!------- featured flavors ------->
+
+<section class="featuredflavours" id="featuredflavours">
+
+    <div class="sectwoheading">
+    <h2>Our featured Flavours</h2>
+    <p>Discover your favourite scoop and make every moment sweeter.</p>
+    </div>
+
+    <!-- flavour cards -->
+    <div class="flavourcontainer" id="flavourcontainer">
+
+    </div>
+
+</section>
+
+
+
+
+
+
+<!-- shopping cart overlay -->
+
+<section class="cart" id="cart">
+
+    <div class="cartsidebar" id="cartsidebar">
+        <div class="cartheader">
+            <h2>Your Cart</h2>
+
+            <button class="closecart" id="closecart">
+             <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+
+
+        <div class="cartcontainer" id="cartcontainer">
+
+        </div>
+
+
+
+        <div class="cartfooter">
+                <div class="carttotal">
+                <h3>Total Amount</h3>
+                <h3 id="carttotal">$0.00</h3>
+        </div>
+
+            <button class="checkoutbtn">
+                Proceed to Checkout
+                <i class="fa-solid fa-arrow-right"></i>
+            </button>
+    </div>
+
+
+    
+
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!---- WHY CHOOSE US ---->
+
+<section class="whychooseus">
+    <div class="whycontainer">
+        <div class="wcuheading">
+            <span>WHY SCOOPE ? </span>
+            <h1> A Little Scoop of Happiness</h1>
+            <p> It's not just ice cream. It's an experience made with love!</p>
+        </div>
+
+        <!-- why choose us card -->
+        <div class="cardcontainer">
+
+            <!-- card 1 -->
+            <div class="whycard">
+                <div class="whyicon">
+                    <i class="fa-solid fa-leaf"></i>
+                </div>
+
+                <h3>Fresh Ingredients</h3>
+                <p>We use fresh and quality ingredients
+                 to make every scoop special.</p>
+            </div>
+
+
+
+            <!-- card 2 -->
+            <div class="whycard">
+                <div class="whyicon">
+                    <i class="fa-solid fa-heart"></i>
+                </div>
+
+                <h3>Made with Love</h3>
+                <p>Every flavour is prepared with care, 
+                passion, and a little sweetness.</p>
+            </div>
+
+
+
+            <!-- card 3 -->
+            <div class="whycard">
+                <div class="whyicon">
+                    <i class="fa-solid fa-ice-cream"></i>
+                </div>
+
+                <h3>Happiness in Every Scoop</h3>
+                <p>  From the first bite to the last, 
+                    every scoop brings a smile </p>
+            </div>
+
+            <!-- card 4 -->
+            <div class="whycard">
+                <div class="whyicon">
+                      <i class="fa-solid fa-star"></i>
+                </div>
+
+                <h3>Unique Flavour Choices</h3>
+                <p>Discover exciting flavours that make every 
+                    visit a delicious adventure.</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!---- EVENTS SECTION ---->
+
+<section class="events" id="events">
+
+    <div class="eventcontainerone">
+        
+
+        <!-- row 1 -->
+
+        <!-- image card 1 -->
+        <div class="eventimage">
+            <img src="img/formimage.png">
+        </div>
+
+        <!-- content card 2-->
+        <div class="eventcontent">
+
+        
+            <span class="eventbadge">
+                <i class="fa-solid fa-champagne-glasses"></i>
+                EVENTS & BULK ORDERS
+            </span>
+
+            <h2>Make Every Celebration 
+                <span> A Little Sweeter!</span> 
+            </h2>
+
+            <p class="eventdescription">
+                From birthday parties and weddings to corporate gatherings,
+                SCOOPE brings Happiness to every occasion with delicious ice creams
+                and special bulk order options.
+            </p>
+
+            <ul class="eventlist">
+                <li>
+                    <i class="fa-solid fa-check"></i>
+                    Perfect for birthdays and weddings
+                </li>
+ 
+                <li>
+                    <i class="fa-solid fa-check"></i>
+                   Special bulk order packages
+                </li>
+
+                <li>
+                    <i class="fa-solid fa-check"></i>
+                    A variety of delicious flavours
+                </li>
+
+                <li>
+                    <i class="fa-solid fa-check"></i>
+                    Perfect for private and corporate events
+                </li>
+                
+            </ul>
+
+            <p class="note">
+                Planning something special ? Tell us about your
+                event and let us help make it memorable!
+            <p>
+        </div>
+    </div>
+
+
+
+    <div class="eventcontainertwo">
+
+        
+        <!-- form -->
+          <div class="eventform">
+            <span  class="eventbadge">
+                <i class="fa-solid fa-envelope"></i>
+                LET'S PLAN YOUR EVENT
+            </span>
+
+            <h2> Send Us An Enquiry</h2>
+
+
+            <form action="" method="POST">
+               
+                <div class="formgroup">
+                    <label>Full Name</label>
+                    <input type="text" id="name" name="name"
+                    placeholder="Enter your name" required>
+                </div>
+
+                <div class="formgroup">
+                    <label>Email Address</label>
+                       <h3 class="invalid" id="emailerror"></h3>
+                    <input type="email" id="email" name="email"
+                    placeholder="Enter your email" required>
+                </div>
+
+                <div class="formgroup">
+                    <label>Phone Number</label>
+                    <h3 class="invalid" id="phoneerror"></h3>
+                    <input type="tel" id="phone" name="phone"
+                    placeholder="Enter your phone number" required>
+                </div>
+
+
+                <div class="formgroup">
+                    <label>Event Type</label>
+                    <select class="selectoptions" id="eventtype" name="event_type" required>
+                        <option value=""> Select Event Type</option>
+                        <option> Birthday </option>
+                        <option>Wedding</option>
+                        <option>Private Party</option>
+                        <option>Corporate Event</option>
+                        <option>Other</option>
+                    </select>
+                </div>
+
+                <div class="formgroup">
+                    <label>Event  Date</label>
+                    <input type="date" id="eventdate" name="event_date"
+                    required>
+                </div>
+
+                <div class="formgroup">
+                    <label>Number of Guests</label>
+                       <h3 class="invalid" id="guesterror"></h3>
+                    <input type="number" name="guests" id="guests"
+                    placeholder="Estimated guests" required>
+                </div>
+
+
+                <div class="formgroup text-area">
+                    <label>Send Us a Message</label>
+                    <textarea name="message" rows="3" id="message"
+                    placeholder="Tell us about your event..."
+                    > </textarea>
+                </div>
+
+                <button type="submit" id="formsubmitbtn" name="event_enquiry">
+                    Send 
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+            </form>
+        </div>
+    </div>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+
+
+<!---- TESTIMONIAL SLIDER ---->
+
+<section class="testimonial">
+    <div class="testcontainer">
+         
+        <!-- decorative elements -->
+        <div class="testshape shape1"></div>
+        <div class="testshape shape2"></div>
+        <div class="testshape shape3"></div>
+
+        <!-- Floating Stars and Hearts -->
+        <i class="fa-solid fa-star teststar star1"></i>
+        <i class="fa-solid fa-heart teststar star2"></i>
+        <i class="fa-solid fa-star teststar star3"></i>
+        <i class="fa-solid fa-heart teststar star4"></i>
+
+        <!-- Extra Decorative Icons -->
+        <i class="fa-solid fa-ice-cream testdecor decor1"></i>
+        <i class="fa-solid fa-cloud testdecor decor2"></i>
+        <i class="fa-solid fa-candy-cane testdecor decor3"></i>
+
+        
+
+        <div class="testheading">
+            <span>HAPPY SCOOPE MOMENTS</span>
+            <h1>Love at First Scoop!</h1>
+            <p>Don't just take our word for it.
+            Hear it from our happy customers!</p>
+        </div>
+
+
+
+        <!-- Testimonial Card -->
+        <div class="testcard">
+
+            <div class="testimage">
+                <img src="img/testimg1.jpg">
+            </div>
+
+            <!-- review -->
+            <div class="testcontent">
+                
+                <div class="quoteicon">
+                        <i class="fa-solid fa-quote-left"></i>
+                </div>
+
+                <div class="staricons">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+
+                <h2>A Little Scoop of Happiness!</h2>
+            
+                <p>   The ice cream is so   creamy and delicious!
+                    Mango Magic is my absolute favourite.
+                    Every visit is a wonderful experience.</p>
+                
+                <div class="testinfo">
+                    <h3>Susan</h3>
+                    <p></p>
+                </div>
+
+            </div> <!-- review -->
+        </div> <!-- testcard -->
+
+        <span class="testsmile">
+            <i class="fa-solid fa-face-grin-hearts testismile"></i>
+        </span>
+
+
+
+        <!-- slider -->
+        
+        <div class="testcontrols">
+            <button id="prevbtn">
+                <i class="fa-solid fa-arrow-left"></i>
+            </button>
+
+            <button id="nextbtn">
+                <i class="fa-solid fa-arrow-right"></i>
+            </button>
+        </div>
+
+
+
+
+    </div> <!-- testcontainer -->
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!---- FOOTER CLASS ---->
+
+<footer class="footer">
+    <div class="footercontainer">
+        
+        <!--logo -->
+        <a href="#" class="f-logo">
+            <img src="img/logo.png" >
+        </a>
+
+
+        <!-- footer cards -->
+        <div class="footercards">
+
+            <!-- card 1 -->
+            <div class="f-card">
+                <div class="f-icon">
+                    <i class="fa-solid fa-compass"></i>
+                </div>
+                <h4>Explore</h4>
+
+                <ul class="f-list">
+                <li>
+                    <a href="#">Our Flavours</a>
+                </li>
+ 
+                <li>
+                   <a href="#"> Sundaes </a>
+                </li>
+
+                <li>
+                    <a href="#"> Best Sellers  </a>
+                </li>
+                </ul>
+
+            </div>
+
+
+
+            <!-- card 2 -->
+            <div class="f-card">
+                <div class="f-icon">
+                    <i class="fa-solid fa-lightbulb"></i>
+                </div>
+                <h4>Discover</h4>
+
+                <ul class="f-list">
+                <li>
+                    <a href="#">Our Story</a>
+                </li>
+ 
+                <li>
+                   <a href="#"> Gallery </a>
+                </li>
+
+                <li>
+                    <a href="#"> Reviews </a>
+                </li>
+                </ul>
+            </div>
+
+            <!-- card 1 -->
+            <div class="f-card">
+                <div class="f-icon">
+                    <i class="fa-solid fa-users"></i>
+                </div>
+                <h4>Connect</h4>
+                 <ul class="f-list">
+                <li>
+                    <i class="fa-brands fa-x-twitter"></i>
+                    <a href="#">Twitter</a>
+                </li>
+ 
+                <li>
+                   <i class="fa-brands fa-instagram"></i>
+                   <a href="#"> Instagram </a>
+                </li>
+
+                <li>
+                     <i class="fa-brands fa-facebook-f"></i>
+                    <a href="#"> Facebook </a>
+                </li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Copyright -->
+        <div class="f-copyright">
+            <p>&copy; 2026 SCOOPE. All rights reserved.</p>
+        </div>
+
+    </div>
+</footer>
+
+
+
+<!-- js code -->
+<script src="script.js" ></script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,826 @@
+
+/* ** TABLET RESPONSIVE  ** */
+
+@media (max-width: 992px) {
+
+    /* NAVBAR */
+    .navbar {
+        padding: 20px 4%;
+    }
+
+    .navlinks {
+        gap: 18px;
+    }
+
+    .navlinks a {
+        font-size: 14px;
+    }
+
+    .navicons {
+        gap: 12px;
+    }
+
+    .logo img {
+        width: 110px;
+        height: 55px;
+    }
+
+
+
+    /* HERO SECTION */
+    .hero {
+        padding: 120px 5% 70px;
+        min-height: 550px;
+        gap: 20px;
+    }
+
+    .herocontent {
+        font-size: 48px;
+    }
+
+    .herobadge {
+        padding: 20px;
+        font-size: 13px;
+    }
+
+    .herocontent p {
+        font-size: 15px;
+    }
+
+    .heroimage img {
+        width: 100%;
+    }
+
+    /* CART SIDEBAR */
+    .cart,
+    .cartsidebar {
+        width: 50%;
+    }
+
+    .cartsidebar {
+        padding: 20px;
+    }
+
+    .cartheader h2 {
+        font-size: 22px;
+    }
+
+    .cartimage img {
+        width: 60px;
+        height: 60px;
+    }
+
+    .nameprice h3 {
+        font-size: 14px;
+    }
+
+
+
+    /* ICE CREAM COLLECTION */
+    .ic-section, .sd-section {
+        padding: 70px 4%;
+    }
+
+    .ic-heading h1 , .sd-section h1{
+        font-size: 36px;
+    }
+
+    .ic-card , .sd-card{
+        width: 30%;
+    }
+
+    .ic-image  , .sd-image{
+        height: 200px;
+    }
+
+    .ic-info , .sd-info {
+        padding: 15px;
+    }
+
+
+
+    /* FEATURED FLAVOURS */
+    .featuredflavours {
+        padding: 80px 5%;
+    }
+
+    .sectwoheading {
+        margin-bottom: 60px;
+    }
+
+    .sectwoheading h2 {
+        font-size: 34px;
+    }
+
+    .flavourcontainer {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+    }
+
+    .flavourcard {
+        width: 100%;
+    }
+
+    .flavourimage {
+        height: 300px;
+    }
+
+    /* EVENTS SECTION */
+    .events {
+        padding: 80px 4%;
+    }
+
+    .eventcontainerone,
+    .eventcontainertwo {
+        gap: 20px;
+    }
+
+    .eventimage {
+        width: 45%;
+    }
+
+    .eventcontent {
+        padding: 22px;
+    }
+
+    .eventcontent h2 {
+        font-size: 27px;
+    }
+
+    /* EVENT FORM */
+    .eventform {
+        padding: 25px;
+    }
+
+    .eventform h2 {
+        font-size: 26px;
+    }
+
+    .eventform form {
+        gap: 15px;
+    }
+
+    .formgroup {
+        width: 47%;
+    }
+}
+
+
+
+
+
+/*** SMALL TABLET RESPONSIVE ****/
+
+@media (max-width: 768px) {
+
+    /* NAVBAR */
+    .navbar {
+        padding: 15px 4%;
+       
+    }
+
+    .logo img {
+        width: 100px;
+        height: 50px;
+    }
+
+    .menubutton {
+        display: block;
+    }
+
+    .navlinks {
+        display: none;
+    }
+
+    .navicons {
+        gap: 15px;
+    }
+
+    .navicons  a {
+        font-size: 18px;
+        
+    }
+
+
+
+    .navlinks {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        padding: 25px;
+        background-color: var(--red);
+        border-bottom: 2px solid var(--pink);}
+
+    .navlinks.active {
+        display: flex;}
+
+    .navlinks li  {
+        border: 2px solid var(--pink);
+        padding: 10px;
+        width: 100%;
+        text-align: center;
+        border-radius: 10px;
+       
+    }
+
+    
+
+     
+    /* Mobile dropdown */
+    .dropdownmenu {
+        position: static;
+        display: none;
+        margin-top: 15px;
+    }
+
+    .dropdown:hover .dropdownmenu {
+        display: block;
+    }
+
+
+
+    /* HERO SECTION */
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 130px 5% 60px;
+        gap: 30px;
+    }
+
+    .herocontent,
+    .heroimage {
+        width: 100%;
+    }
+
+    .herocontent {
+        font-size: 42px;
+    }
+
+    .herobadge {
+        padding: 15px 20px;
+        margin-bottom: 20px;
+    }
+
+    .herocontent p {
+        font-size: 15px;
+        line-height: 1.5;
+    }
+
+    .heroimage img {
+        width: 80%;
+    }
+
+    /* CART SIDEBAR */
+    .cart,
+    .cartsidebar {
+        width: 65%;
+    }
+
+    .cartsidebar {
+        padding: 15px;
+    }
+
+    .cartcontainer {
+        padding-top: 30px;
+    }
+
+    .cartitem {
+        gap: 10px;
+        padding: 10px;
+    }
+
+    .cartimage img {
+        width: 55px;
+        height: 55px;
+    }
+
+    .nameprice {
+        flex-wrap: wrap;
+    }
+
+    .nameprice h3 {
+        font-size: 13px;
+    }
+
+    .nameprice p {
+        font-size: 13px;
+    }
+
+
+
+    /* ICE CREAM COLLECTION */
+    .ic-section , .sd-section {
+        padding: 60px 4%;
+    }
+
+    .ic-heading , .sd-heading {
+        margin-bottom: 30px;
+    }
+
+    .ic-heading h1 , .sd-heading h1 {
+        font-size: 30px;
+    }
+
+    .ic-heading p , .sd-heading p {
+        font-size: 14px;
+    }
+
+    .category-btns , .sd-category-btns {
+        gap: 10px;
+        margin-bottom: 35px;
+    }
+
+    .ic-buttons , .sd-buttons {
+        padding: 12px 18px;
+        font-size: 13px;
+    }
+
+    .ic-flavours , .sd-flavours {
+        gap: 20px;
+    }
+
+    .ic-card , .sd-card {
+        width: 47%;
+    }
+
+    .ic-image , .sd-image{
+        height: 190px;
+    }
+
+    .ic-info h3 , .sd-info h3 {
+        font-size: 18px;
+    }
+
+    .ic-info , .sd-info {
+        padding: 15px;
+    }
+
+    .ic-price  , .sd-price{
+        font-size: 18px;
+    }
+
+
+    /* * FEATURED FLAVOURS */
+    .featuredflavours {
+        padding: 60px 4%;
+    }
+
+    .sectwoheading {
+        margin-bottom: 45px;
+    }
+
+    .sectwoheading h2 {
+        font-size: 30px;
+    }
+
+    .sectwoheading p {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    .flavourcontainer {
+        gap: 20px;
+    }
+
+    .flavourimage {
+        height: 260px;
+    }
+
+    .flavourdetails {
+        padding: 15px;
+    }
+
+    /* EVENTS SECTION */
+    .events {
+        padding: 60px 4%;
+        background-attachment: scroll;
+    }
+
+    .eventcontainerone,
+    .eventcontainertwo {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .eventimage {
+        width: 100%;
+        height: 350px;
+    }
+
+    .eventcontent {
+        width: 100%;
+        padding: 25px;
+    }
+
+    .eventcontent h2 {
+        font-size: 27px;
+    }
+
+    /* EVENT FORM */
+    .eventform {
+        width: 100%;
+        padding: 25px;
+    }
+
+    .eventform h2 {
+        font-size: 25px;
+    }
+
+    .formgroup {
+        width: 47%;
+    }
+
+    /* WHY CHOOSE US */
+
+    .whychooseus{
+        padding: 60px; 5%;
+    }
+
+    .wcuheading h1{
+       font-size: 30px;
+    }
+
+    .whycard{
+        gap: 20px;
+    }
+
+    .whycard{
+        max-width: 100%;
+    }
+}
+
+
+
+/**** MOBILE RESPONSIVE  ****/
+
+@media (max-width: 576px) {
+
+    /* NAVBAR */
+    .navbar {
+        padding: 12px 15px;
+    }
+
+    .logo img {
+        width: 85px;
+        height: 45px;
+    }
+
+    .menubutton {
+        font-size: 21px;
+        padding: 7px 10px;
+    }
+
+    .navicons {
+        gap: 10px;
+    }
+
+    .navicons a {
+        font-size: 16px;
+    }
+
+    /* HERO SECTION */
+    .hero {
+        padding: 110px 20px 45px;
+        min-height: auto;
+    }
+
+    .herocontent {
+        font-size: 32px;
+        line-height: 1.2;
+    }
+
+    .herobadge {
+        padding: 12px 15px;
+        font-size: 11px;
+        border-radius: 15px;
+        margin-bottom: 18px;
+    }
+
+    .herocontent p {
+        font-size: 13px;
+        margin-top: 20px;
+        margin-bottom: 20px;
+    }
+
+    .herobtn {
+        font-size: 13px;
+        padding: 12px;
+    }
+
+    .heroimage img {
+        width: 100%;
+    }
+
+    /* CART SIDEBAR */
+    .cart,
+    .cartsidebar {
+        width: 100%;
+    }
+
+    .cartsidebar {
+        padding: 15px;
+    }
+
+    .cartheader {
+        padding-bottom: 20px;
+    }
+
+    .cartheader h2 {
+        font-size: 21px;
+    }
+
+    .cartcontainer {
+        padding-top: 25px;
+        gap: 12px;
+    }
+
+    .cartitem {
+        gap: 10px;
+        padding: 10px;
+    }
+
+    .cartimage img {
+        width: 50px;
+        height: 50px;
+    }
+
+    .nameprice h3 {
+        font-size: 13px;
+    }
+
+    .nameprice p {
+        font-size: 12px;
+    }
+
+    .cartquantity button {
+        padding: 5px 8px;
+    }
+
+    .deleteitem {
+        font-size: 17px;
+    }
+
+    .checkoutbtn {
+        font-size: 17px;
+    }
+
+
+
+
+    /* ICE CREAM COLLECTION */
+    .ic-section , .sd-section {
+        padding: 45px 15px;
+    }
+
+    .ic-heading  , .sd-heading{
+        margin-bottom: 25px;
+    }
+
+    .ic-heading span , .sd-heading span {
+        font-size: 11px;
+        letter-spacing: 3px;
+    }
+
+    .ic-heading h1  , .sd-heading h1{
+        font-size: 25px;
+    }
+
+    .ic-heading p , .sd-heading p {
+        font-size: 13px;
+    }
+
+    .category-btns , .sd-category-btns {
+        gap: 8px;
+        margin-bottom: 30px;
+    }
+
+    .ic-buttons , .sd-buttons {
+        padding: 10px 14px;
+        font-size: 12px;
+        border-radius: 10px;
+    }
+
+    .ic-flavours , .sd-flavours {
+        gap: 20px;
+    }
+
+    .ic-card , .sd-card {
+        width: 100%;
+        max-width: 330px;
+    }
+
+    .ic-image , .sd-image {
+        height: 230px;
+    }
+
+    .ic-info , .sd-info {
+        padding: 18px;
+    }
+
+    .ic-info h3  , .sd-info h3{
+        font-size: 18px;
+    }
+
+    .ic-info p  , .sd-info p{
+        font-size: 13px;
+    }
+
+
+
+    /* FEATURED FLAVOURS */
+    .featuredflavours {
+        padding: 50px 15px;
+    }
+
+    .sectwoheading {
+        margin-bottom: 35px;
+    }
+
+    .sectwoheading h2 {
+        font-size: 25px;
+        margin: 10px 0;
+    }
+
+    .sectwoheading p {
+        font-size: 13px;
+        line-height: 1.5;
+    }
+
+    .flavourcontainer {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .flavourcard {
+        width: 100%;
+        max-width: 330px;
+        margin: auto;
+    }
+
+    .flavourimage {
+        height: 280px;
+    }
+
+    .flavourdetails {
+        padding: 15px;
+    }
+
+    /* EVENTS SECTION */
+    .events {
+        padding: 45px 15px;
+        background-attachment: scroll;
+    }
+
+    .eventcontainerone,
+    .eventcontainertwo {
+        gap: 18px;
+        margin-bottom: 25px;
+    }
+
+    .eventimage {
+        height: 230px;
+        border-width: 3px;
+    }
+
+    .eventcontent {
+        padding: 18px;
+        border-width: 3px;
+    }
+
+    .eventbadge {
+        font-size: 13px;
+    }
+
+    .eventcontent h2 {
+        font-size: 23px;
+        margin: 12px 0;
+    }
+
+    .eventcontent p {
+        font-size: 13px;
+        line-height: 1.6;
+    }
+
+    .eventlist {
+        font-size: 13px;
+    }
+
+    .note {
+        font-size: 13px;
+    }
+
+    /* EVENT FORM */
+    .eventform {
+        padding: 18px;
+        border-width: 2px;
+    }
+
+    .eventform h2 {
+        font-size: 22px;
+    }
+
+    .eventform form {
+        flex-direction: column;
+        gap: 15px;
+        padding: 0;
+    }
+
+    .formgroup {
+        width: 100%;
+    }
+
+    .eventform input,
+    .eventform select,
+    .eventform textarea {
+        padding: 11px;
+        font-size: 13px;
+    }
+
+    .eventform button {
+        width: 100%;
+    }
+
+    /* WHY CHOOS US */
+    .why-heading h1 {
+        font-size: 26px;
+    }
+
+    .why-heading p {
+        font-size: 14px;
+    }
+
+    .why-card {
+        padding: 30px 20px;
+    }
+
+}
+
+
+
+/**** EXTRA SMALL MOBILE (Max 350px) ****/
+
+@media (max-width: 350px) {
+
+    .navbar {
+        padding: 10px;
+    }
+
+    .logo img {
+        width: 70px;
+        height: 40px;
+    }
+
+    .navicons {
+        gap: 7px;
+    }
+
+    .navicons a {
+        font-size: 14px;
+    }
+
+    .menubutton {
+        font-size: 18px;
+        padding: 6px 8px;
+    }
+
+    .herocontent {
+        font-size: 27px;
+    }
+
+    .herobadge {
+        font-size: 10px;
+    }
+
+    .ic-heading h1 , .sd-heading h1 {
+        font-size: 22px;
+    }
+
+    .ic-buttons , .sd-buttons {
+        padding: 9px 11px;
+        font-size: 11px;
+    }
+
+    .ic-card  , .sd-card{
+        max-width: 100%;
+    }
+
+
+    /** FEATURED FLAVOURS **/
+
+    .flavourimage {
+        height: 230px;
+    }
+
+    .eventcontent h2 {
+        font-size: 20px;
+    }
+
+    .eventform {
+        padding: 14px;
+    }
+}
